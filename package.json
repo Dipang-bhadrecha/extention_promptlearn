@@ -1,0 +1,25 @@
+{
+  "name": "floating-assistant-box",
+  "version": "1.0.0",
+  "description": "A production-ready draggable and resizable floating box on every webpage",
+  "type": "module",
+  "scripts": {
+    "generate-icons": "node scripts/generate-icons.js",
+    "validate": "node scripts/validate.js",
+    "build": "npm run generate-icons",
+    "lint": "echo 'Add your linter here'"
+  },
+  "keywords": [
+    "browser-extension",
+    "chrome",
+    "firefox",
+    "floating-box",
+    "draggable",
+    "resizable"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "sharp": "^0.33.0"
+  }
+}
